@@ -1,0 +1,33 @@
+{
+ "n": 4764,
+ "name": "Theatre Comedy Curator",
+ "function": "theatre comedy curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb703",
+ "layout": "proscenium",
+ "port": 47640,
+ "defaults": [
+  54.0,
+  13.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  40.5,
+  5.06,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (comic scenes)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"38\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\"/><circle cx=\"46\" cy=\"50\" r=\"5\" fill=\"#ffb703\"/><circle cx=\"74\" cy=\"50\" r=\"5\" fill=\"#ffb703\"/><path d=\"M40 70 q20 18 40 0\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
