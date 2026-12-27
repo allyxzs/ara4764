@@ -1,0 +1,10 @@
+name: ara4764
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Comedy Curator — theatre comedy curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4764, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4764:
+    main: src/main.cr
